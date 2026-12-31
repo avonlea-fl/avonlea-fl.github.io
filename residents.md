@@ -46,6 +46,7 @@ The [deed restrictions summary](/realtors/#deed-restrictions) covers the other r
 ### Gate, Roads, and Mail
 
 * **Gate:** The front gate is maintained by the HOA. New lot buyers receive two remote controls at closing.
+* **Replacement and extra remotes:** Owners buy their own. The gate works with the Linear MultiCode 3089, a one-button 300 MHz remote sold by [Amazon](https://www.amazon.com/dp/B000JILOK8) and other retailers. Inside the remote is a row of ten small code switches. Set them to match the switches in a remote that already opens the gate. If you have no working remote to copy, email the HOA at [avonleahoainfo@gmail.com](mailto:avonleahoainfo@gmail.com).
 * **Roads:** SE 101st Court Road, SE 102nd Avenue Road, and SE 118th Lane are private roads owned and maintained by the HOA, not Marion County. Overnight on-street parking is prohibited (§5.8.7).
 * **Mail delivery:** USPS delivers to cluster mailboxes near the front gate. There is no door-to-door delivery.
 
