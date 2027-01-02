@@ -62,7 +62,7 @@ The lake access common area on Smith Lake has the boat ramp, pier, and parking l
 
 ### Governing Documents
 
-The recorded Declaration of Covenants and Restrictions, all amendments, and the recorded plats are on the Information for Real Estate Agents page under [Governing Documents](/realtors/#governing-documents) and [Recorded Plats](/realtors/#recorded-plats).
+The recorded Declaration of Covenants and Restrictions, all amendments, and the recorded plats are on the Information for Real Estate Agents page under [Governing Documents](/realtors/#governing-documents) and [Recorded Plats](/realtors/#recorded-plats). A [combined copy of the Declaration](/declaration/) merges the amendments into one text. It is unofficial, one 2024 easement change is explained there in a note, and the recorded documents govern.
 
 ### Contact
 
