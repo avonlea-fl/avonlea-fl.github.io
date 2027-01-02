@@ -40,6 +40,8 @@ Copies of the recorded Declaration of Covenants and Restrictions and all amendme
 * [Fourth Amendment (PDF)](/docs/covenants/2019-11-19_Amendment_OR7081-246.pdf), recorded 11/19/2019, File No. 2019121705, OR Book 7081, Page 246
 * [Certificate of Fourth Amendment (PDF)](/docs/covenants/2024-12-11_Amendment_OR8491-168.pdf), adopted 03/04/2023 and recorded 12/11/2024, File No. 2024162535, OR Book 8491, Page 168. Although titled "Fourth Amendment," this is a separate, later amendment from the one recorded in 2019.
 
+To read the Declaration with the amendments merged into one text, see the [combined copy](/declaration/). It is unofficial and for convenience only, and one 2024 change to the conservation easements is explained in a note there because it could not be fully written into the text. The recorded documents above govern.
+
 ### Recorded Plats
 
 Copies of the recorded subdivision plats, from the Official Records of Marion County, Florida. The plats show each lot's dimensions, its developable area under the Hamlet designation, and the easements. To verify one in the [Marion County Clerk's Official Records search](https://nvweb.marioncountyclerk.org/BrowserView/), use the Book/Page tab and choose PLAT as the book type. The [property map](/map/) is drawn from these plats.
